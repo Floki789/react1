@@ -1,0 +1,272 @@
+.app-container {
+  font-family: 'Lato', sans-serif;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.app-logo {
+  width: 400px;
+}
+
+@media (max-width: 768px) {
+  .app-logo {
+    width: 300px;
+  }
+}
+
+.boxes-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  align-items: center;
+}
+
+.kundenprofil-box {
+  width: 240px;
+  margin: 0 auto;
+}
+
+.new-boxes-row {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.familie-column,
+.budget-column,
+.bilanz-column,
+.vorsorge-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 240px;
+  max-width: 300px;
+}
+
+@media (max-width: 1000px) {
+  .new-boxes-row {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+/* Modal Styling */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  width: 400px;
+  max-width: 90%;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  font-family: 'Lato', sans-serif;
+}
+
+.modal-content h2 {
+  font-size: 18px;
+  margin-bottom: 16px;
+  color: #1F2A44;
+}
+
+.modal-field {
+  margin-bottom: 16px;
+}
+
+.modal-field label {
+  display: block;
+  font-size: 14px;
+  color: #1F2A44;
+  margin-bottom: 4px;
+}
+
+.modal-field input,
+.modal-field select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #D1D5DB;
+  border-radius: 8px;
+  font-size: 14px;
+  color: #1F2A44;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.modal-save-button,
+.modal-cancel-button {
+  background-color: #4B5563;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+}
+
+.modal-save-button:hover {
+  background-color: #6B7280;
+}
+
+.modal-cancel-button {
+  background-color: #D1D5DB;
+  color: #1F2A44;
+}
+
+.modal-cancel-button:hover {
+  background-color: #E5E7EB;
+}
+
+/* Left-align all info-text paragraphs */
+.info-text p {
+  text-align: left;
+  margin: 5px 0;
+}
+
+/* Summary Boxes */
+.budget-uebersicht-box,
+.bilanz-uebersicht-box,
+.nettoeinkommen-gesamt-box,
+.ausgaben-gesamt-box,
+.immobilien-gesamt-box,
+.liquiditaet-gesamt-box,
+.anlagen-gesamt-box,
+.schulden-gesamt-box {
+  background-color: #e0f7fa; /* Light cyan background */
+  border: 2px solid #26a69a; /* Teal border */
+  padding: 10px;
+  margin: 10px; /* Angepasst auf 10px, identisch zu einkommen-item-box */
+}
+
+/* Box and Item Box Styling */
+.familie-box,
+.budget-box,
+.bilanz-box,
+.vorsorge-box,
+.erwerbstaetige-box,
+.kinder-box,
+.einkommen-box,
+.ausgaben-box,
+.immobilien-box,
+.liquiditaet-box,
+.anlagen-box,
+.schulden-box,
+.erste-saeule-box,
+.zweite-saeule-box,
+.dritte-saeule-box {
+  margin: 10px;
+  padding: 15px; /* Erhöhtes Padding für inneren Abstand */
+}
+
+.erwerbstaetige-item-box,
+.kind-box,
+.einkommen-item-box,
+.ausgaben-item-box,
+.immobilie-box,
+.liquiditaet-item-box,
+.anlagen-item-box,
+.schulden-item-box,
+.erste-saeule-item-box,
+.zweite-saeule-item-box,
+.dritte-saeule-item-box,
+.hypothek-box {
+  margin: 10px;
+  padding: 10px;
+}
+
+/* Button Styles */
+.add-erwerbstaetige-button,
+.add-kind-button,
+.add-immobilie-button,
+.add-einkommen-button,
+.add-ausgaben-button,
+.add-property-button,
+.add-hypothek-button,
+.add-liquiditaet-button,
+.add-anlagen-button,
+.add-schulden-button {
+  margin: 10px;
+  padding: 8px 16px;
+  background-color: #4B5563;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+}
+
+.add-erwerbstaetige-button:hover,
+.add-kind-button:hover,
+.add-immobilie-button:hover,
+.add-einkommen-button:hover,
+.add-ausgaben-button:hover,
+.add-property-button:hover,
+.add-hypothek-button:hover,
+.add-liquiditaet-button:hover,
+.add-anlagen-button:hover,
+.add-schulden-button:hover {
+  background-color: #6B7280;
+}
+
+.button-group {
+  display: flex;
+  gap: 8px;
+  justify-content: flex-start;
+  margin-top: 10px;
+}
+
+.edit-button,
+
+
+
+.edit-button {
+  background-color: #26a69a;
+  color: #fff;
+}
+
+.edit-button:hover {
+  background-color: #218838;
+}
+
+.delete-button {
+  background-color: #26a69a; /* Gleiche Farbe wie edit-button */
+  color: #fff;
+  padding: 8px 16px; /* Gleiche Padding wie edit-button */
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  height: 36px; /* Gleiche Höhe wie edit-button */
+  line-height: 1; /* Konsistenz mit edit-button */
+}
+
+.delete-button:hover {
+  background-color: #218838; /* Gleicher Hover-Effekt wie edit-button */
+}

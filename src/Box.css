@@ -1,0 +1,227 @@
+.box {
+  border-radius: 12px;
+  padding: 20px;
+  color: #1F2A44;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  text-align: left;
+  width: 200px;
+  min-height: 80px;
+  position: relative;
+}
+
+.box:hover {
+  transform: translateY(-2px);
+}
+
+.box > * {
+  margin: 8px 0;
+}
+
+.kundenprofil-box {
+  background-color: #4B5563;
+  border: 2px solid #374151;
+  color: #fff;
+  width: 240px;
+  align-items: center;
+  text-align: center;
+}
+
+.familie-box,
+.budget-box,
+.bilanz-box,
+.vorsorge-box {
+  width: 240px;
+  padding: 20px;
+  background-color: #4B5563;
+  border: 2px solid #374151;
+  color: #fff;
+  align-items: center;
+  text-align: center;
+}
+
+.erwerbstaetige-box,
+.kinder-box,
+.einkommen-box,
+.ausgaben-box,
+.immobilien-box,
+.liquiditaet-box,
+.anlagen-box,
+.erste-saeule-box,
+.zweite-saeule-box,
+.dritte-saeule-box,
+.schulden-box {
+  background-color: #FECACA;
+  border: 2px solid #374151;
+  width: 200px;
+  align-items: center;
+  text-align: center;
+}
+
+.erwerbstaetige-item-box,
+.kind-box,
+.einkommen-item-box,
+.ausgaben-item-box,
+.immobilie-box,
+.liquiditaet-item-box,
+.anlagen-item-box,
+.erste-saeule-item-box,
+.zweite-saeule-item-box,
+.dritte-saeule-item-box,
+.schulden-item-box {
+  width: 180px;
+  margin-left: 10px;
+  margin-right: 10px;
+  background-color: #FEE2E2;
+  border: 2px solid #374151;
+}
+
+.hypothek-box {
+  width: 160px;
+  margin-left: 10px;
+  margin-right: 10px;
+  background-color: #E5E7EB;
+  border: 2px solid #374151;
+}
+
+.immobilie-box {
+  align-items: center;
+}
+
+.erwerbstaetige-item-box h2,
+.kind-box h2,
+.einkommen-item-box h2,
+.hypothek-box h2,
+.ausgaben-item-box h2,
+.immobilie-box h2,
+.erste-saeule-item-box h2,
+.zweite-saeule-item-box h2,
+.dritte-saeule-item-box h2,
+.schulden-item-box h2 {
+  font-size: 16px;
+  margin: 0 0 8px 0;
+  text-align: left;
+  width: 100%;
+}
+
+.info-text {
+  font-size: 14px;
+  color: #1F2A44;
+  text-align: center;
+  width: 100%;
+  margin: 0 0 8px 0;
+}
+
+.info-text p {
+  margin: 4px 0;
+}
+
+.erwerbstaetige-1-box,
+.erwerbstaetige-2-box,
+.erwerbstaetige-3-box,
+.erwerbstaetige-4-box,
+.kind-1-box,
+.kind-2-box,
+.kind-3-box,
+.kind-4-box,
+.einkommen-1-box,
+.einkommen-2-box,
+.einkommen-3-box,
+.einkommen-4-box,
+.ausgaben-1-box,
+.ausgaben-2-box,
+.ausgaben-3-box,
+.ausgaben-4-box,
+.ausgaben-5-box,
+.ausgaben-6-box,
+.immobilie-1-box,
+.immobilie-2-box,
+.immobilie-3-box,
+.immobilie-4-box,
+.immobilie-5-box,
+.immobilie-6-box,
+.hypothek-1-box,
+.hypothek-2-box,
+.hypothek-3-box,
+.hypothek-4-box,
+.liquiditaet-1-box,
+.liquiditaet-2-box,
+.liquiditaet-3-box,
+.liquiditaet-4-box,
+.anlagen-1-box,
+.anlagen-2-box,
+.anlagen-3-box,
+.anlagen-4-box,
+.erste-saeule-1-box,
+.erste-saeule-2-box,
+.erste-saeule-3-box,
+.erste-saeule-4-box,
+.zweite-saeule-1-box,
+.zweite-saeule-2-box,
+.zweite-saeule-3-box,
+.zweite-saeule-4-box,
+.dritte-saeule-1-box,
+.dritte-saeule-2-box,
+.dritte-saeule-3-box,
+.dritte-saeule-4-box,
+.schulden-1-box,
+.schulden-2-box,
+.schulden-3-box,
+.schulden-4-box {
+  background-color: #FEE2E2;
+  border: 2px solid #374151;
+}
+
+
+.edit-button {
+  background-color: #4B5563;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font-family: 'Lato', sans-serif;
+  font-size: 12px;
+  margin-top: 8px;
+  align-self: center;
+}
+
+.edit-button:hover {
+  background-color: #6B7280;
+}
+
+.add-erwerbstaetige-button,
+.add-kind-button,
+.add-einkommen-button,
+.add-ausgaben-button,
+.add-property-button,
+.add-hypothek-button,
+.add-liquiditaet-button,
+.add-anlagen-button,
+.add-schulden-button {
+  background-color: #4B5563;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-family: 'Lato', sans-serif;
+  font-size: 14px;
+  margin-top: 10px;
+}
+
+.add-erwerbstaetige-button:hover,
+.add-kind-button:hover,
+.add-einkommen-button:hover,
+.add-ausgaben-button:hover,
+.add-property-button:hover,
+.add-hypothek-button:hover,
+.add-liquiditaet-button:hover,
+.add-anlagen-button:hover,
+.add-schulden-button:hover {
+  background-color: #6B7280;
+}

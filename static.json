@@ -1,0 +1,7 @@
+// static.json
+{
+    "root": "build/",
+    "routes": {
+      "/**": "index.html"
+    }
+  }
